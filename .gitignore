@@ -1,0 +1,10 @@
+# Archivos y carpetas que no deben subirse a Git
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.ide
+*.db
